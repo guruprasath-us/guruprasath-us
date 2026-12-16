@@ -27,34 +27,22 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 - Tools & Platforms: Google Colab, Jupyter Notebook, Git, GitHub
 - Core Skills: Analytical Thinking, Problem-Solving, Statistical Analysis, Data Interpretation
 
-## 🚀 Featured Projects
-
-| Project | Category | Repository |
-|---|---|---|
-| Loan Approval Prediction | Classification | [View Project](YOUR_LINK) |
-| Used Car Price Prediction | Regression | [View Project](YOUR_LINK) |
-| Stock Closing Price Prediction | Regression | [View Project](YOUR_LINK) |
-| Healthcare Patient Analysis | Data Analysis | [View Project](YOUR_LINK) |
-| E-Commerce Data Warehouse | SQL Analytics | [View Project](YOUR_LINK) |
-| Sales Performance Dashboard | Power BI | [View Project](YOUR_LINK) |
-
-
 📂 My Projects
 
 
 ## 📂 My Projects
 
-### 1. Loan Approval Prediction Using Machine Learning Classification - [View Project](YOUR_GITHUB_LINK)
+### Loan Approval Prediction Using Machine Learning Classification - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### 2. Used Car Price Prediction Using Machine Learning Regression - [View Project](YOUR_GITHUB_LINK)
+### Used Car Price Prediction Using Machine Learning Regression - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### 3. Stock Market Closing Price Prediction Using Machine Learning - [View Project](YOUR_GITHUB_LINK)
+### Stock Market Closing Price Prediction Using Machine Learning - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### 4. Healthcare Patient Data Analysis and Visualization Using Python & Matplotlib - [View Project](YOUR_GITHUB_LINK)
+### Healthcare Patient Data Analysis and Visualization Using Python & Matplotlib - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### 5. E-Commerce Customer, Sales and Product Data Warehousing & Analytics - [View Project](https://github.com/guruprasath-us/E-Commerce-Customer-Sales-and-Product-Data-Warehousing-Analytics)
+### E-Commerce Customer, Sales and Product Data Warehousing & Analytics - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### 6. Sales Performance Analysis and Interactive Power BI Dashboard - [View Project](YOUR_GITHUB_LINK)
+### Sales Performance Analysis and Interactive Power BI Dashboard - [View Project]([YOUR_GITHUB_LINK](https://github.com/guruprasath-us?tab=repositories))
 
 
 🤝 Let's Connect
