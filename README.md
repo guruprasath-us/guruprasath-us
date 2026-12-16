@@ -27,23 +27,19 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 - Tools & Platforms: Google Colab, Jupyter Notebook, Git, GitHub
 - Core Skills: Analytical Thinking, Problem-Solving, Statistical Analysis, Data Interpretation
 
-📂 My Projects
-
-
 ## 📂 My Projects
 
-### Loan Approval Prediction Using Machine Learning Classification - [View Project](https://github.com/guruprasath-us?tab=repositories)
+### - Loan Approval Prediction Using Machine Learning Classification - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### Used Car Price Prediction Using Machine Learning Regression - [View Project](https://github.com/guruprasath-us?tab=repositories)
+### - Used Car Price Prediction Using Machine Learning Regression - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### Stock Market Closing Price Prediction Using Machine Learning - [View Project](https://github.com/guruprasath-us?tab=repositories)
+### - Stock Market Closing Price Prediction Using Machine Learning - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### Healthcare Patient Data Analysis and Visualization Using Python & Matplotlib - [View Project](https://github.com/guruprasath-us?tab=repositories)
+### - Healthcare Patient Data Analysis and Visualization Using Python & Matplotlib - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### E-Commerce Customer, Sales and Product Data Warehousing & Analytics - [View Project](https://github.com/guruprasath-us?tab=repositories)
+### - E-Commerce Customer, Sales and Product Data Warehousing & Analytics - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### Sales Performance Analysis and Interactive Power BI Dashboard - [View Project]([YOUR_GITHUB_LINK](https://github.com/guruprasath-us?tab=repositories))
-
+### - Sales Performance Analysis and Interactive Power BI Dashboard - [View Project]([YOUR_GITHUB_LINK](https://github.com/guruprasath-us?tab=repositories))
 
 🤝 Let's Connect
 
