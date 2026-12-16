@@ -15,36 +15,17 @@ using data-driven approaches.
 
 Welcome to my GitHub! I'm passionate about transforming raw data into meaningful insights and solving real-world problems through data.
 
+💻 Technical Skills
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
-
-
-## 🛠️ Technical Skills
-
-**Programming**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Data Analysis**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-**Machine Learning**
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-**Visualization**
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-
-**Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
+- Programming Languages: Python
+- Python Libraries: Pandas, NumPy, Matplotlib, Seaborn
+- Data Analysis: Data Cleaning, Data Preprocessing, Data Manipulation, Exploratory Data Analysis (EDA), Feature Engineering
+- Machine Learning: Supervised Learning, Regression, Classification, Model Training, Model Evaluation, Scikit-learn
+- Data Visualization: Power BI, Matplotlib, Seaborn, Interactive Dashboards, Data Reporting
+- Database Management: MySQL, SQL Queries, Joins, Subqueries, Data Warehousing
+- Microsoft Excel: Pivot Tables, VLOOKUP, Data Sorting, Filtering, Data Analysis
+- Tools & Platforms: Google Colab, Jupyter Notebook, Git, GitHub
+- Core Skills: Analytical Thinking, Problem-Solving, Statistical Analysis, Data Interpretation
 
 ## 🚀 Featured Projects
 
@@ -60,12 +41,7 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 
 📂 My Projects
 
-### E-Commerce Customer, Sales and Product Data Warehousing & Analytics
-- Designed an E-commerce Data Warehouse using SQL and MySQL.
-- Organized customer, order, sales, and product data.
-- Implemented Fact and Dimension tables using Star Schema.
-- Developed SQL queries for business and sales analytics.
-- **Technologies:** SQL, MySQL, Python.
+### E-Commerce Customer, Sales and Product Data Warehousing & Analytics - [View Project]([YOUR_LINK](https://github.com/guruprasath-us/E-Commerce-Customer-Sales-and-Product-Data-Warehousing-Analytics))
 
 ### Healthcare Patient Data Analysis and Visualization Using Python & Matplotlib
 - Performed data cleaning and preprocessing on healthcare datasets.
