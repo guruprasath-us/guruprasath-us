@@ -41,41 +41,21 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 
 📂 My Projects
 
-### E-Commerce Customer, Sales and Product Data Warehousing & Analytics - [View Project]([YOUR_LINK](https://github.com/guruprasath-us/E-Commerce-Customer-Sales-and-Product-Data-Warehousing-Analytics))
 
-### Healthcare Patient Data Analysis and Visualization Using Python & Matplotlib
-- Performed data cleaning and preprocessing on healthcare datasets.
-- Conducted EDA to identify patterns and trends.
-- Analyzed patient demographics, age distribution, and gender distribution.
-- Created visualizations using Matplotlib.
-- **Technologies:** Python, Pandas, NumPy, Matplotlib, Google Colab.
+## 📂 My Projects
 
-### Sales Performance Analysis and Interactive Power BI Dashboard
-- Developed an interactive dashboard to analyze sales performance.
-- Cleaned and transformed data using Power Query.
-- Created KPI cards and DAX measures.
-- Analyzed product-wise, category-wise, and regional sales performance.
-- **Technologies:** Power BI, Power Query, DAX, Excel.
+### 1. Loan Approval Prediction Using Machine Learning Classification - [View Project](YOUR_GITHUB_LINK)
 
-### Stock Market Closing Price Prediction Using Machine Learning
-- Developed a regression model to predict stock market closing prices.
-- Analyzed historical stock market data from multiple companies.
-- Performed data cleaning, preprocessing, and Exploratory Data Analysis.
-- **Dataset:** 30 companies across multiple industries.
-- **Technologies:** Python, Pandas, NumPy, Matplotlib, Scikit-learn, Google Colab.
+### 2. Used Car Price Prediction Using Machine Learning Regression - [View Project](YOUR_GITHUB_LINK)
 
-### Used Car Price Prediction Using Machine Learning Regression
-- Developed a regression model to predict used car prices.
-- Performed data preprocessing and feature engineering.
-- Analyzed vehicle features and their relationship with selling prices.
-- **Technologies:** Python, Pandas, NumPy, Matplotlib, Scikit-learn, Google Colab.
+### 3. Stock Market Closing Price Prediction Using Machine Learning - [View Project](YOUR_GITHUB_LINK)
 
-### Loan Approval Prediction Using Machine Learning Classification
-- Developed a classification model to predict loan approval or rejection.
-- Performed data cleaning, preprocessing, and Exploratory Data Analysis (EDA).
-- Implemented Logistic Regression.
-- Achieved 94% accuracy.
-- **Technologies:** Python, Pandas, NumPy, Matplotlib, Scikit-learn, Google Colab.
+### 4. Healthcare Patient Data Analysis and Visualization Using Python & Matplotlib - [View Project](YOUR_GITHUB_LINK)
+
+### 5. E-Commerce Customer, Sales and Product Data Warehousing & Analytics - [View Project](https://github.com/guruprasath-us/E-Commerce-Customer-Sales-and-Product-Data-Warehousing-Analytics)
+
+### 6. Sales Performance Analysis and Interactive Power BI Dashboard - [View Project](YOUR_GITHUB_LINK)
+
 
 🤝 Let's Connect
 
