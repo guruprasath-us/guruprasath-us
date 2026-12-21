@@ -40,7 +40,7 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 
 ### - E-Commerce Customer, Sales and Product Data Warehousing & Analytics - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
-### - Sales Performance Analysis and Interactive Power BI Dashboard - [View Project]([YOUR_GITHUB_LINK](https://github.com/guruprasath-us?tab=repositories))
+### - Sales Performance Analysis and Interactive Power BI Dashboard - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
 🤝 Let's Connect
 
