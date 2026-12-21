@@ -1,5 +1,4 @@
-
-# 👋 Hi, I'm Guru Prasath S.
+# 👋 Hi, I'm Guru Prasath US.
 
 ### Aspiring Data Scientist | Python | SQL | Machine Learning
 
@@ -28,6 +27,8 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 - Core Skills: Analytical Thinking, Problem-Solving, Statistical Analysis, Data Interpretation
 
 ## 📂 My Projects
+
+### - Diabetes Risk Prediction Using Machine Learning Classification - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
 ### - Loan Approval Prediction Using Machine Learning Classification - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
