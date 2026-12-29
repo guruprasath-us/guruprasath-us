@@ -29,7 +29,6 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 ## 📂 My Projects
 
 ### - Diabetes Risk Prediction Using Machine Learning Classification - [View Project](https://github.com/guruprasath-us?tab=repositories)
-
 ### - Loan Approval Prediction Using Machine Learning Classification - [View Project](https://github.com/guruprasath-us?tab=repositories)
 
 ### - Used Car Price Prediction Using Machine Learning Regression - [View Project](https://github.com/guruprasath-us?tab=repositories)
