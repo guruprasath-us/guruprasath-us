@@ -29,13 +29,15 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 ## 📂 My Projects
 
 ## Projects [View Project](https://github.com/guruprasath-us?tab=repositories)
+### - Credit Card Customer Segmentation Using Unsupervised Machine Learning
+### - Student Academic Performance Segmentation Using Unsupervised Machine Learning
 ### - Diabetes Risk Prediction Using Machine Learning Classification
 ### - Loan Approval Prediction Using Machine Learning Classification
 ### - Used Car Price Prediction Using Machine Learning Regression
-### - Stock Market Closing Price Prediction Using Machine Learning
+### - Stock Market Closing Price Prediction Using Machine Learning Regression
 ### - Healthcare Patient Data Analysis and Visualization Using Python & Matplotlib
-### - E-Commerce Customer, Sales and Product Data Warehousing & Analytics
 ### - Sales Performance Analysis and Interactive Power BI Dashboard 
+### - E-Commerce Customer, Sales and Product Data Warehousing & Analytics
 
 🤝 Let's Connect
 
