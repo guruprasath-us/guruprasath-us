@@ -28,18 +28,14 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 
 ## 📂 My Projects
 
-### - Diabetes Risk Prediction Using Machine Learning Classification - [View Project](https://github.com/guruprasath-us?tab=repositories)
-### - Loan Approval Prediction Using Machine Learning Classification - [View Project](https://github.com/guruprasath-us?tab=repositories)
-
-### - Used Car Price Prediction Using Machine Learning Regression - [View Project](https://github.com/guruprasath-us?tab=repositories)
-
-### - Stock Market Closing Price Prediction Using Machine Learning - [View Project](https://github.com/guruprasath-us?tab=repositories)
-
-### - Healthcare Patient Data Analysis and Visualization Using Python & Matplotlib - [View Project](https://github.com/guruprasath-us?tab=repositories)
-
-### - E-Commerce Customer, Sales and Product Data Warehousing & Analytics - [View Project](https://github.com/guruprasath-us?tab=repositories)
-
-### - Sales Performance Analysis and Interactive Power BI Dashboard - [View Project](https://github.com/guruprasath-us?tab=repositories)
+## Projects [View Project](https://github.com/guruprasath-us?tab=repositories)
+### - Diabetes Risk Prediction Using Machine Learning Classification
+### - Loan Approval Prediction Using Machine Learning Classification
+### - Used Car Price Prediction Using Machine Learning Regression
+### - Stock Market Closing Price Prediction Using Machine Learning
+### - Healthcare Patient Data Analysis and Visualization Using Python & Matplotlib
+### - E-Commerce Customer, Sales and Product Data Warehousing & Analytics
+### - Sales Performance Analysis and Interactive Power BI Dashboard 
 
 🤝 Let's Connect
 
